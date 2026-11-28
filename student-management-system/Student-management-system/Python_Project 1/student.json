@@ -1,0 +1,47 @@
+[
+    {
+        "id": "ST001",
+        "name": "Pranav Raj",
+        "age": 18,
+        "course": "B.Tech CSE",
+        "marks": 99.0,
+        "attendance": 99.0,
+        "grade": "A+"
+    },
+    {
+        "id": "ST002",
+        "name": "Shivansh Raj",
+        "age": 19,
+        "course": "B.Tech Cybersecurity",
+        "marks": 94.0,
+        "attendance": 97.0,
+        "grade": "A+"
+    },
+    {
+        "id": "ST003",
+        "name": "Mohit Nain",
+        "age": 21,
+        "course": "B.Tech A.I.",
+        "marks": 90.0,
+        "attendance": 90.0,
+        "grade": "A+"
+    },
+    {
+        "id": "ST004",
+        "name": "Anand Sharma",
+        "age": 20,
+        "course": "B.Tech Robotics",
+        "marks": 55.0,
+        "attendance": 75.0,
+        "grade": "D"
+    },
+    {
+        "id": "ST005",
+        "name": "Madhav R. Nair",
+        "age": 19,
+        "course": "B.Tech CSE",
+        "marks": 86.0,
+        "attendance": 88.0,
+        "grade": "A"
+    }
+]
